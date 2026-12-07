@@ -8,6 +8,7 @@ def average_of_positives(numbers):
             # print(total)
             count += 1
         # print(count)
-    return total / count
-
+    return float(0) if count == 0 else total / count
+ 
 print(average_of_positives([4, -2, 6, 0]))
+print(average_of_positives([-1, -5]))
